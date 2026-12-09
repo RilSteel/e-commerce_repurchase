@@ -1,0 +1,41 @@
+{
+  "version": "1",
+  "metadata": {
+    "marimo_version": "0.26.1",
+    "script_metadata_hash": null
+  },
+  "cells": [
+    {
+      "id": "Hbol",
+      "code_hash": null,
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "jAmB",
+      "code_hash": "d29de3e7232adf39113513a7fb984f74",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "ZGfk",
+      "code_hash": "12c500ed0b7879105fb46af0f246be87",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-ui-element object-id='ZGfk-0' random-id='0d8b9606-3d59-a040-3f9e-42df4223b869'><marimo-table data-initial-value='&#91;&#93;' data-label='null' data-data='&quot;&#91;{&#92;&quot;order_id&#92;&quot;:&#92;&quot;00010242fe8c5a6d1ba2dd792cb16214&#92;&quot;,&#92;&quot;order_item_id&#92;&quot;:1,&#92;&quot;product_id&#92;&quot;:&#92;&quot;4244733e06e7ecb4970a6e2683c13e61&#92;&quot;,&#92;&quot;seller_id&#92;&quot;:&#92;&quot;48436dade18ac8b2bce089ec2a041202&#92;&quot;,&#92;&quot;shipping_limit_date&#92;&quot;:&#92;&quot;2017-09-19 09:45:35&#92;&quot;,&#92;&quot;price&#92;&quot;:58.9,&#92;&quot;freight_value&#92;&quot;:13.29},{&#92;&quot;order_id&#92;&quot;:&#92;&quot;00018f77f2f0320c557190d7a144bdd3&#92;&quot;,&#92;&quot;order_item_id&#92;&quot;:1,&#92;&quot;product_id&#92;&quot;:&#92;&quot;e5f2d52b802189ee658865ca93d83a8f&#92;&quot;,&#92;&quot;seller_id&#92;&quot;:&#92;&quot;dd7ddc04e1b6c2c614352b383efe2d36&#92;&quot;,&#92;&quot;shipping_limit_date&#92;&quot;:&#92;&quot;2017-05-03 11:05:13&#92;&quot;,&#92;&quot;price&#92;&quot;:239.9,&#92;&quot;freight_value&#92;&quot;:19.93},{&#92;&quot;order_id&#92;&quot;:&#92;&quot;000229ec398224ef6ca0657da4fc703e&#92;&quot;,&#92;&quot;order_item_id&#92;&quot;:1,&#92;&quot;product_id&#92;&quot;:&#92;&quot;c777355d18b72b67abbeef9df44fd0fd&#92;&quot;,&#92;&quot;seller_id&#92;&quot;:&#92;&quot;5b51032eddd242adc84c38acab88f23d&#92;&quot;,&#92;&quot;shipping_limit_date&#92;&quot;:&#92;&quot;2018-01-18 14:48:30&#92;&quot;,&#92;&quot;price&#92;&quot;:199.0,&#92;&quot;freight_value&#92;&quot;:17.87},{&#92;&quot;order_id&#92;&quot;:&#92;&quot;00024acbcdf0a6daa1e931b038114c75&#92;&quot;,&#92;&quot;order_item_id&#92;&quot;:1,&#92;&quot;product_id&#92;&quot;:&#92;&quot;7634da152a4610f1595efa32f14722fc&#92;&quot;,&#92;&quot;seller_id&#92;&quot;:&#92;&quot;9d7a1d34a5052409006425275ba1c2b4&#92;&quot;,&#92;&quot;shipping_limit_date&#92;&quot;:&#92;&quot;2018-08-15 10:10:18&#92;&quot;,&#92;&quot;price&#92;&quot;:12.99,&#92;&quot;freight_value&#92;&quot;:12.79},{&#92;&quot;order_id&#92;&quot;:&#92;&quot;00042b26cf59d7ce69dfabb4e55b4fd9&#92;&quot;,&#92;&quot;order_item_id&#92;&quot;:1,&#92;&quot;product_id&#92;&quot;:&#92;&quot;ac6c3623068f30de03045865e4e10089&#92;&quot;,&#92;&quot;seller_id&#92;&quot;:&#92;&quot;df560393f3a51e74553ab94004ba5c87&#92;&quot;,&#92;&quot;shipping_limit_date&#92;&quot;:&#92;&quot;2017-02-13 13:57:51&#92;&quot;,&#92;&quot;price&#92;&quot;:199.9,&#92;&quot;freight_value&#92;&quot;:18.14},{&#92;&quot;order_id&#92;&quot;:&#92;&quot;00048cc3ae777c65dbb7d2a0634bc1ea&#92;&quot;,&#92;&quot;order_item_id&#92;&quot;:1,&#92;&quot;product_id&#92;&quot;:&#92;&quot;ef92defde845ab8450f9d70c526ef70f&#92;&quot;,&#92;&quot;seller_id&#92;&quot;:&#92;&quot;6426d21aca402a131fc0a5d0960a3c90&#92;&quot;,&#92;&quot;shipping_limit_date&#92;&quot;:&#92;&quot;2017-05-23 03:55:27&#92;&quot;,&#92;&quot;price&#92;&quot;:21.9,&#92;&quot;freight_value&#92;&quot;:12.69},{&#92;&quot;order_id&#92;&quot;:&#92;&quot;00054e8431b9d7675808bcb819fb4a32&#92;&quot;,&#92;&quot;order_item_id&#92;&quot;:1,&#92;&quot;product_id&#92;&quot;:&#92;&quot;8d4f2bb7e93e6710a28f34fa83ee7d28&#92;&quot;,&#92;&quot;seller_id&#92;&quot;:&#92;&quot;7040e82f899a04d1b434b795a43b4617&#92;&quot;,&#92;&quot;shipping_limit_date&#92;&quot;:&#92;&quot;2017-12-14 12:10:31&#92;&quot;,&#92;&quot;price&#92;&quot;:19.9,&#92;&quot;freight_value&#92;&quot;:11.85},{&#92;&quot;order_id&#92;&quot;:&#92;&quot;000576fe39319847cbb9d288c5617fa6&#92;&quot;,&#92;&quot;order_item_id&#92;&quot;:1,&#92;&quot;product_id&#92;&quot;:&#92;&quot;557d850972a7d6f792fd18ae1400d9b6&#92;&quot;,&#92;&quot;seller_id&#92;&quot;:&#92;&quot;5996cddab893a4652a15592fb58ab8db&#92;&quot;,&#92;&quot;shipping_limit_date&#92;&quot;:&#92;&quot;2018-07-10 12:30:45&#92;&quot;,&#92;&quot;price&#92;&quot;:810.0,&#92;&quot;freight_value&#92;&quot;:70.75},{&#92;&quot;order_id&#92;&quot;:&#92;&quot;0005a1a1728c9d785b8e2b08b904576c&#92;&quot;,&#92;&quot;order_item_id&#92;&quot;:1,&#92;&quot;product_id&#92;&quot;:&#92;&quot;310ae3c140ff94b03219ad0adc3c778f&#92;&quot;,&#92;&quot;seller_id&#92;&quot;:&#92;&quot;a416b6a846a11724393025641d4edd5e&#92;&quot;,&#92;&quot;shipping_limit_date&#92;&quot;:&#92;&quot;2018-03-26 18:31:29&#92;&quot;,&#92;&quot;price&#92;&quot;:145.95,&#92;&quot;freight_value&#92;&quot;:11.65},{&#92;&quot;order_id&#92;&quot;:&#92;&quot;0005f50442cb953dcd1d21e1fb923495&#92;&quot;,&#92;&quot;order_item_id&#92;&quot;:1,&#92;&quot;product_id&#92;&quot;:&#92;&quot;4535b0e1091c278dfd193e5a1d63b39f&#92;&quot;,&#92;&quot;seller_id&#92;&quot;:&#92;&quot;ba143b05f0110f0dc71ad71b4466ce92&#92;&quot;,&#92;&quot;shipping_limit_date&#92;&quot;:&#92;&quot;2018-07-06 14:10:56&#92;&quot;,&#92;&quot;price&#92;&quot;:53.99,&#92;&quot;freight_value&#92;&quot;:11.4}&#93;&quot;' data-total-rows='112650' data-total-columns='7' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='true' data-page-size='10' data-field-types='&#91;&#91;&quot;order_id&quot;,&#91;&quot;string&quot;,&quot;str&quot;&#93;&#93;,&#91;&quot;order_item_id&quot;,&#91;&quot;integer&quot;,&quot;int64&quot;&#93;&#93;,&#91;&quot;product_id&quot;,&#91;&quot;string&quot;,&quot;str&quot;&#93;&#93;,&#91;&quot;seller_id&quot;,&#91;&quot;string&quot;,&quot;str&quot;&#93;&#93;,&#91;&quot;shipping_limit_date&quot;,&#91;&quot;string&quot;,&quot;str&quot;&#93;&#93;,&#91;&quot;price&quot;,&#91;&quot;number&quot;,&quot;float64&quot;&#93;&#93;,&#91;&quot;freight_value&quot;,&#91;&quot;number&quot;,&quot;float64&quot;&#93;&#93;&#93;' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='true' data-show-data-types='true' data-show-page-size-selector='true' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='&#91;&#93;' data-hidden-columns='&#91;&#93;' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+          }
+        }
+      ],
+      "console": []
+    }
+  ]
+}
